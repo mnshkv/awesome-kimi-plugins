@@ -65,6 +65,7 @@ Curated list companion: [hashgraph-online/awesome-ai-plugins → Kimi Plugins](h
 |---|---|---|
 | [**kimi-code-review-plugin**](https://github.com/mnshkv/kimi-code-review-plugin) | Branch→PR→CI→review in one agent run: parallel review subagents, validation-based false-positive filtering, severity reports, optional inline PR comments. Anthropic's code-review, ported. | `/plugins install https://github.com/mnshkv/kimi-code-review-plugin` |
 | [**kimi-code-simplifier-plugin**](https://github.com/mnshkv/kimi-code-simplifier-plugin) | Two-phase code simplification — pick the approach, then refine recent changes for clarity and consistency while preserving exact functionality. Skill or delegatable agent. Anthropic's code-simplifier, ported. | `/plugins install https://github.com/mnshkv/kimi-code-simplifier-plugin` |
+| [**Evidence Review**](https://github.com/hermes-labs-ai/.github/commit/635b8bda0349ddecc69cc75792fdec9cb573d5cf) | Check how missing AI evaluation cases affect the reported pass rate with a read-only evidence review tool. | `/plugins install https://github.com/hermes-labs-ai/.github/commit/635b8bda0349ddecc69cc75792fdec9cb573d5cf` |
 
 ## 🚀 Feature Development
 

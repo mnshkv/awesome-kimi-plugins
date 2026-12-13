@@ -297,6 +297,12 @@
       ]
     },
     {
+      "id": "hermes-evidence-review",
+      "displayName": "Evidence Review",
+      "description": "Check how missing AI evaluation cases affect the reported pass rate with a read-only evidence review tool.",
+      "source": "https://github.com/hermes-labs-ai/.github/commit/635b8bda0349ddecc69cc75792fdec9cb573d5cf"
+    },
+    {
       "id": "feature-dev",
       "displayName": "Feature Dev",
       "description": "Guided 7-phase feature development (discovery → explore → clarify → architect → implement → review → summary) with specialized explorer, architect and reviewer agents.",
