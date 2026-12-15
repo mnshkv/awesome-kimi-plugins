@@ -47,6 +47,14 @@
       ]
     },
     {
+      "id": "brewpage-publish",
+      "displayName": "BrewPage Publish",
+      "description": "Publish HTML, Markdown, static sites, and files from Kimi Code as shareable BrewPage links.",
+      "source": "https://github.com/kochetkov-ma/brewpage-publish-plugins/releases/download/v1.2.1/brewpage-kimi-code-1.2.1.zip",
+      "version": "1.2.1",
+      "sha256sum": "58e6c5ef5a7fcfeed88672891bd3e11c4c34682e08f33ca661daf020604848e5"
+    },
+    {
       "id": "ace-music-by-ace",
       "displayName": "ACE Music by Ace Data Cloud",
       "description": "Generate metered songs and lyrics with an Ace Data Cloud API key and retrieve results by task ID.",
