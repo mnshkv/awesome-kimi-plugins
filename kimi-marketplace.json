@@ -50,9 +50,23 @@
       "id": "brewpage-publish",
       "displayName": "BrewPage Publish",
       "description": "Publish HTML, Markdown, static sites, and files from Kimi Code as shareable BrewPage links.",
-      "source": "https://github.com/kochetkov-ma/brewpage-publish-plugins/releases/download/v1.1.2/brewpage-kimi-code-1.1.2.zip",
-      "version": "1.1.2",
-      "sha256sum": "c8bf348161511ae849ab881ccfa39b5e4f7cdb04e02808489af764257e8c7afd"
+      "source": "https://github.com/kochetkov-ma/brewpage-publish-plugins/releases/download/v1.2.1/brewpage-kimi-code-1.2.1.zip",
+      "version": "1.2.1",
+      "sha256sum": "58e6c5ef5a7fcfeed88672891bd3e11c4c34682e08f33ca661daf020604848e5"
+    },
+    {
+      "id": "ace-music-by-ace",
+      "displayName": "ACE Music by Ace Data Cloud",
+      "description": "Generate metered songs and lyrics with an Ace Data Cloud API key and retrieve results by task ID.",
+      "source": "https://github.com/AceDataCloud/ACEMusicKimiCode/tree/f736e3bd6ee0d8f3117324e3958f97126e9cba52",
+      "clients": [
+        "cli"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux"
+      ]
     },
     {
       "id": "android-studio",
