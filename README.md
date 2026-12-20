@@ -49,6 +49,7 @@ Curated list companion: [hashgraph-online/awesome-ai-plugins → Kimi Plugins](h
 |---|---|---|
 | [**superpowers**](https://github.com/obra/superpowers) | A battery of workflow skills — brainstorming, systematic debugging, TDD, planning — with Kimi tool-name remapping built in. | `/plugins install https://github.com/obra/superpowers` |
 | [**KimiQB**](https://github.com/alicankiraz1/KimiQB) | Vibecoding-first planning: interrogates the task, keeps specs and checklists honest before code gets written. | `/plugins install https://github.com/alicankiraz1/KimiQB` |
+| [**Agenteca**](https://github.com/Agenteca/agenteca-kimi) | Search, inspect, install and update AI agent packages (skills, agents, commands, hooks, MCP servers) from the open Agenteca catalog, showing a plan before anything is written. | `/plugins install https://github.com/Agenteca/agenteca-kimi` |
 | [**kimi-code-statusbar-plugin**](https://github.com/arsfy/kimi-code-statusbar-plugin) | Extra TUI status-bar metrics: tokens/sec, prompt-cache hit rate, plan usage windows. | `/plugins install https://github.com/arsfy/kimi-code-statusbar-plugin` |
 | [**kimi-context-optimizer**](https://github.com/egorfedorov/kimi-context-optimizer) | Cuts redundant reads and weak prompts using wire.jsonl ground truth — 63% measured token savings. | `/plugins install https://github.com/egorfedorov/kimi-context-optimizer` |
 
