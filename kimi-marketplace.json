@@ -61,6 +61,20 @@
       ]
     },
     {
+      "id": "agenteca",
+      "displayName": "Agenteca",
+      "description": "Search, inspect, install and update AI agent packages (skills, agents, commands, hooks, MCP servers) from the open Agenteca catalog, showing a plan before anything is written.",
+      "source": "https://github.com/Agenteca/agenteca-kimi",
+      "clients": [
+        "cli"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux"
+      ]
+    },
+    {
       "id": "android-studio",
       "displayName": "Android Studio",
       "description": "Android development from Kimi Code: adb, emulators and devices, screenshots, UI automation, Gradle builds and tests, and Android Studio control via the JetBrains MCP server.",
