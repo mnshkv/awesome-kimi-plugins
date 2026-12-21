@@ -32,6 +32,15 @@
       ]
     },
     {
+      "id": "mnemoverse",
+      "displayName": "Mnemoverse",
+      "description": "Save project decisions in Kimi Code and recall them in other MCP clients using a Mnemoverse account with browser sign-in.",
+      "source": "https://github.com/mnemoverse/claude-plugin",
+      "clients": [
+        "cli"
+      ]
+    },
+    {
       "id": "html-css-to-image",
       "displayName": "HTML/CSS to Image API",
       "description": "Let the agent capture live website screenshots and render HTML/CSS into images or PDFs without managing a browser.",
