@@ -29,6 +29,7 @@ Curated list companion: [hashgraph-online/awesome-ai-plugins → Kimi Plugins](h
 |---|---|---|
 | [**deja (deja-vu)**](https://github.com/vshulcz/deja-vu) | Shared local memory across 43 coding agents: past transcripts, file blame, error-fix history, cross-agent handoff. MCP + skills + hooks. | `/plugins install https://github.com/vshulcz/deja-vu` |
 | [**GoodMemory**](https://github.com/hjqcan/GoodMemory) | Local-first, auditable cross-session project memory with scoped recall, traceable provenance and approval-gated writes. | `/plugins install https://github.com/hjqcan/GoodMemory` |
+| [**Mnemoverse**](https://github.com/mnemoverse/claude-plugin) | Save project decisions in Kimi Code and recall them in other MCP clients using a Mnemoverse account with browser sign-in. | `/plugins install https://github.com/mnemoverse/claude-plugin` |
 
 ## 🌐 Web & Media
 
