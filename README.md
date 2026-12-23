@@ -36,6 +36,7 @@ Curated list companion: [hashgraph-online/awesome-ai-plugins → Kimi Plugins](h
 |---|---|---|
 | [**HTML/CSS to Image API**](https://github.com/htmlcsstoimage/agent-plugins) | Capture live website screenshots, render HTML/CSS into images or PDFs — no browser management. | `/plugins install https://github.com/htmlcsstoimage/agent-plugins` |
 | [**ACE Music by Ace Data Cloud**](https://github.com/AceDataCloud/ACEMusicKimiCode) | Generate metered songs and lyrics with an Ace Data Cloud API key and retrieve results by task ID. | `/plugins install https://github.com/AceDataCloud/ACEMusicKimiCode` |
+| [**QR Code & Barcode Scanner**](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-plugin) | Reads QR codes and barcodes in the images on your computer: QR, Data Matrix, EAN, UPC, Code 128 and more. Works offline, without an account. | `/plugins install https://github.com/qrcode-ai-com/qrcode-barcode-scanner-plugin` |
 
 ## 🧪 Testing & Browsers
 
